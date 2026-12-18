@@ -57,7 +57,7 @@ export default function Article({ articleRef }) {
         <p>The right to lead must be earned through competence, not acquired merely through designation or years of service.</p>
         <p>If developers constitute the technological foundation of an organisation, then what exactly qualifies an HR professional to exercise unchecked authority over the very foundation upon which that organisation stands?</p>
         <p>Perhaps that is a question worth addressing before introducing another policy to evaluate the competence of technical talent.</p>
-        <p className="closing"><strong>Before questioning the competence of those who build the organisation, perhaps it is equally important to evaluate the competence of those who claim the authority to govern them.</strong></p>
+        <p className="closing"><strong>Before questioning the competence of those who help build the organisation, perhaps it is equally important to evaluate the competence of those who claim the authority to govern them.</strong></p>
       </section>
 
       <div className="end-mark" aria-label="End of essay">◆</div>
