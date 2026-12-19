@@ -93,7 +93,6 @@ export default function Article({ articleRef }) {
         <p>If such policies reflect the extent of their professional judgment, they reveal more about their depth of thinking than the competence of the talent being evaluated.</p>
         <p className="pull"><strong>Batting on a flat pitch for years does not make someone an exceptional batsman. True batting ability is tested against swing, spin, and googlies.</strong></p>
         <p>Similarly, spending years within an established organisational system does not necessarily demonstrate the competence required to overcome complex challenges.</p>
-        <p className="pull"><strong>Do not mistake favourable batting conditions for exceptional batting ability, or organisational seniority for exceptional professional competence.</strong></p>
       </section>
 
       <section id="seniority" aria-label="Seniority and merit">
